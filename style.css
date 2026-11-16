@@ -299,8 +299,8 @@ nav a.active {
 }
 
 
-/* =================================
-   HOME MOBILE
+* =================================
+  HOME MOBILE
 ================================= */
 
 @media (max-width: 900px) {
@@ -1559,4 +1559,29 @@ nav a.active {
   .read-more {
     justify-self: center;
   }
+}
+
+/* =================================
+   JAVASCRIPT FORM VALIDATION
+================================= */
+
+.error-message {
+  display: block;
+  margin-top: 6px;
+  color: #d00000;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+#successMessage {
+  margin-top: 20px;
+  color: #147a28;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 2px solid #ff0000;
+  outline-offset: 2px;
 }
