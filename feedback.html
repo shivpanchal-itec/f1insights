@@ -56,6 +56,7 @@
             name="first-name"
             placeholder="John"
           >
+          <small class="error-message" id="firstNameError"></small>
 
         </div>
 
@@ -71,6 +72,7 @@
             name="last-name"
             placeholder="Roberts"
           >
+          <small class="error-message" id="lastNameError"></small>
 
         </div>
 
@@ -86,6 +88,7 @@
             name="email"
             placeholder="abd@email.com"
           >
+          <small class="error-message" id="emailError"></small>
 
         </div>
 
@@ -102,6 +105,7 @@
             name="likes"
             placeholder="Thoughts..."
           ></textarea>
+          <small class="error-message" id="likesError"></small>
 
         </div>
 
@@ -126,6 +130,7 @@
         <button class="feedback-submit" type="submit">
           Submit Feedback
         </button>
+        <p id="successMessage" role="status" aria-live="polite"></p>
 
       </form>
 

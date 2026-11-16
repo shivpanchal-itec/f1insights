@@ -1,4 +1,4 @@
-alert("JavaScript is connected!");
+
 document.addEventListener("DOMContentLoaded", function () {
 
   const form = document.getElementById("feedbackForm");
