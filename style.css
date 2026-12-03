@@ -299,7 +299,7 @@ nav a.active {
 }
 
 
-* =================================
+/* =================================
   HOME MOBILE
 ================================= */
 
@@ -1584,4 +1584,24 @@ nav a.active {
 .form-group textarea:focus {
   outline: 2px solid #ff0000;
   outline-offset: 2px;
+}
+
+/* Clickable Quick Update Cards */
+
+a.info-card {
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease,
+              transform 0.2s ease;
+}
+
+a.info-card:hover {
+  background-color: #252525;
+  transform: translateY(-4px);
+}
+
+a.info-card:focus-visible {
+  outline: 3px solid red;
+  outline-offset: 4px;
 }
